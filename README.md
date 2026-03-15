@@ -48,7 +48,7 @@ La descomposicion en valores singulares revela la estructura del espacio vectori
 
 ![Simulacion 3D](Imagenes/Simulacion%203D%20—%20Microfono%20Laser.png)
 
-Escena 3D animada del montaje completo: caja insonorizada, vidrio vibrante, laser KY-008, BPW34 en tubo negro, circuito TIA + MAX9814 en protoboard, y laptop con MATLAB.
+Escena 3D animada del montaje completo: caja insonorizada, vidrio vibrante,laser industrial D18x65mm 650nm 5mW sobre soporte Neiko, BPW34 en tubo negro, ESP32 como fuente 5V, circuito TIA LM358 + MAX9814 + modulo jack ShillehTek en protoboard 830pts, y laptop con MATLAB.
 
 ---
 
@@ -62,15 +62,17 @@ Escena 3D animada del montaje completo: caja insonorizada, vidrio vibrante, lase
 
 | Componente | Funcion | Valor clave |
 |---|---|---|
-| Laser KY-008 (650 nm) | Fuente de luz | P = 0.5 mW |
+| Laser D18x65mm 650nm 5mW | Fuente de luz, enfocable | P = 5 mW, punto continuo |
 | BPW34 (fotodiodo PIN) | Luz → corriente | R = 0.3 A/W @ 650 nm |
 | LM358 (TIA) | Corriente → voltaje | Rf = 10 kΩ, Cf = 100 pF |
 | Capacitor C_ac | Bloqueo DC | 10 µF |
 | MAX9814 HiLetgo | Amplificador AGC | Av = 40 dB (GAIN flotante) |
 | Capacitor C_sal | Bloqueo offset salida | 47 µF |
-| Jack 3.5 mm | Interfaz PC | Entrada microfono |
+| Modulo Jack ShillehTek 3.5mm | Interfaz PC | Entrada microfono, breakout TRRS |
+| ESP32 DIYables | Fuente de alimentacion 5V | Pin VIN → rail protoboard |
+| Soporte Neiko con pinzas | Posicionar laser en angulo | Ajuste ~30° sobre el vidrio |
 
-**Alimentacion:** +5V + GND  
+**Alimentacion:** ESP32 VIN (+5V) + GND → protoboard
 
 ---
 
@@ -127,7 +129,7 @@ No requiere Simulink ni Simscape.
    V_TIA = I_foto × Rf   (Rf = 10 kΩ)
 5. C_ac elimina el offset DC
 6. MAX9814 amplifica con AGC automatico (40 dB)
-7. Jack PC → MATLAB captura la senal digitalizada
+7. Modulo Jack ShillehTek 3.5mm → jack microfono PC → MATLAB
 ```
 
 ### Reconstruccion por FFT
