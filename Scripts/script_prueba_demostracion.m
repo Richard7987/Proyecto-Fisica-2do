@@ -1,6 +1,6 @@
 %% SCRIPT DE PRUEBA Y DEMOSTRACIÓN
 % Proyecto: Microfono Laser — Reconstruccion de Sonido por Vibracion de Vidrio
-% Hardware: Laser KY-008 → vidrio vibrante → BPW34 → TIA LM358 → MAX9814 → PC
+% Hardware: Laser D18x65mm 650nm 5mW → vidrio vibrante → BPW34 → TIA LM358 → MAX9814 (ShillehTek Jack) → PC
 % Metodo:   FFT + filtrado espectral + IFFT
 %
 % Fisica 2do Semestre — Ondas, Oscilaciones y Espacios Vectoriales
@@ -352,7 +352,7 @@ fprintf('\nINTERPRETACION:\n');
 fprintf('  Error RMS   : diferencia entre original y reconstruida\n');
 fprintf('  SNR (dB)    : razon senal-ruido en la reconstruccion\n');
 fprintf('  Correlacion : 1.0 = perfecta, 0.0 = sin relacion\n');
-fprintf('\n  Pipeline simulado: Laser KY-008 → vidrio vibrante → BPW34\n');
+fprintf('\n  Pipeline simulado: Laser D18x65mm 5mW → vidrio vibrante → BPW34\n');
 fprintf('                     → TIA LM358 (Rf=%.0fkOhm) → MAX9814 (Av=%.0f)\n', ...
         Rf_TIA/1e3, Av_MAX);
 fprintf('                     → jack PC → MATLAB FFT\n');
