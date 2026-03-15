@@ -71,7 +71,6 @@ Escena 3D animada del montaje completo: caja insonorizada, vidrio vibrante, lase
 | Jack 3.5 mm | Interfaz PC | Entrada microfono |
 
 **Alimentacion:** +5V + GND  
-**Costo estimado:** ~$150–230 MXN (sin componentes ya disponibles)
 
 ---
 
