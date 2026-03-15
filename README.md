@@ -1,6 +1,6 @@
 # 🔬 Microfono Laser — Reconstruccion de Sonido por Vibracion de Vidrio
 
-**Fisica 2do Semestre · Ondas, Oscilaciones y Espacios Vectoriales**  
+**Fisica Ondas, Oscilaciones y Espacios Vectoriales**  
 **Autor:** Bernal Estrada Alejandro
 
 ---
