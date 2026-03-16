@@ -4,7 +4,7 @@
 **Autor:** Alejandro B. E.
 
 ---
-
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=Richard7987/Proyecto-Fisica-2do)
 ## Descripcion
 
 Sistema optico-electronico que captura el sonido dentro de una caja insonorizada **sin contacto fisico**, usando la vibracion que el audio imprime sobre un vidrio. Un laser de 650 nm apunta al vidrio; el reflejo modulado por las vibraciones es capturado por un fotodiodo BPW34, amplificado por un TIA LM358 y un MAX9814, y digitalizado via el jack de microfono de la PC. MATLAB aplica la Transformada de Fourier para reconstruir el audio original.
@@ -21,12 +21,12 @@ Bocina → vibra vidrio → laser reflejado → BPW34 → TIA LM358 → MAX9814 
 
 ![Resultados completos](Imagenes/Sistema%20Laser-Fotosensor%20—%20Resultados%20Completos.png)
 
-| Señal | Frec. base | Error RMS | SNR (dB) | Correlacion |
-|---|---|---|---|---|
-| Tono puro | 1000 Hz | 2.79 × 10⁻⁶ | **102.1 dB** | 1.0000 |
-| Acorde Do Mayor | 262 Hz | 2.87 × 10⁻⁴ | **62.1 dB** | 1.0000 |
-| Barrido chirp | 100–1000 Hz | 1.06 × 10⁻² | **30.5 dB** | 0.9996 |
-| Compleja (5 armonicos) | 262 Hz | 3.00 × 10⁻⁴ | **63.1 dB** | 1.0000 |
+| Señal                  | Frec. base  | Error RMS   | SNR (dB)     | Correlacion |
+|------------------------|-------------|-------------|--------------|-------------|
+| Tono puro              | 1000 Hz     | 2.79 × 10⁻⁶ | **102.1 dB** | 1.0000      |
+| Acorde Do Mayor        | 262 Hz      | 2.87 × 10⁻⁴ | **62.1 dB**  | 1.0000      |
+| Barrido chirp          | 100–1000 Hz | 1.06 × 10⁻² | **30.5 dB**  | 0.9996      |
+| Compleja (5 armonicos) | 262 Hz      | 3.00 × 10⁻⁴ | **63.1 dB**  | 1.0000      |
 
 ---
 
@@ -60,17 +60,17 @@ Escena 3D animada del montaje completo: caja insonorizada, vidrio vibrante,laser
 
 ## Hardware
 
-| Componente | Funcion | Valor clave |
-|---|---|---|
-| Laser D18x65mm 650nm 5mW | Fuente de luz, enfocable | P = 5 mW, punto continuo |
-| BPW34 (fotodiodo PIN) | Luz → corriente | R = 0.3 A/W @ 650 nm |
-| LM358 (TIA) | Corriente → voltaje | Rf = 10 kΩ, Cf = 100 pF |
-| Capacitor C_ac | Bloqueo DC | 10 µF |
-| MAX9814 HiLetgo | Amplificador AGC | Av = 40 dB (GAIN flotante) |
-| Capacitor C_sal | Bloqueo offset salida | 47 µF |
-| Modulo Jack ShillehTek 3.5mm | Interfaz PC | Entrada microfono, breakout TRRS |
-| ESP32 DIYables | Fuente de alimentacion 5V | Pin VIN → rail protoboard |
-| Soporte Neiko con pinzas | Posicionar laser en angulo | Ajuste ~30° sobre el vidrio |
+| Componente                   | Funcion                    | Valor clave                      |
+|------------------------------|----------------------------|----------------------------------|
+| Laser D18x65mm 650nm 5mW     | Fuente de luz, enfocable   | P = 5 mW, punto continuo         |
+| BPW34 (fotodiodo PIN)        | Luz → corriente            | R = 0.3 A/W @ 650 nm             |
+| LM358 (TIA)                  | Corriente → voltaje        | Rf = 10 kΩ, Cf = 100 pF          |
+| Capacitor C_ac               | Bloqueo DC                 | 10 µF                            |
+| MAX9814 HiLetgo              | Amplificador AGC           | Av = 40 dB (GAIN flotante)       |
+| Capacitor C_sal              | Bloqueo offset salida      | 47 µF                            |
+| Modulo Jack ShillehTek 3.5mm | Interfaz PC                | Entrada microfono, breakout TRRS |
+| ESP32 DIYables               | Fuente de alimentacion 5V  | Pin VIN → rail protoboard        |
+| Soporte Neiko con pinzas     | Posicionar laser en angulo | Ajuste ~30° sobre el vidrio      |
 
 **Alimentacion:** ESP32 VIN (+5V) + GND → protoboard
 
